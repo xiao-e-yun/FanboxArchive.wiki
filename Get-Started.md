@@ -26,11 +26,15 @@ Open https://www.fanbox.cc/ then click `F12`, you will see this page, following 
 ![image](https://github.com/user-attachments/assets/f4e6cc81-e522-4f70-a1e0-5e884b93b884)
 
 ## Open the archive
-### you will get a folder
+you will get a folder
 ![image](https://github.com/user-attachments/assets/30c2663d-d4ba-4003-8363-f8e88d0c65b9)
-### download PostArchiverViewer and put it in current folder  
+
+### Download viewer
+download PostArchiverViewer and put it in current folder  
 https://github.com/[xiao-e-yun/PostArchiverViewer](https://github.com/xiao-e-yun/PostArchiverViewer)
 ![image](https://github.com/user-attachments/assets/cbcbc61d-1fc9-4c5f-bff7-4bd8f8611f7e)
+
+### Open in browser 
 It will note `Listening on http://localhost:3000`, you can open it on browser or `CTRL` + `Click` to open
 ![image](https://github.com/user-attachments/assets/9d35a3eb-b83a-4e16-a26a-f904eafbb6de)
 
