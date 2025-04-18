@@ -28,7 +28,7 @@ you will get a folder.
 ![image](https://github.com/user-attachments/assets/30c2663d-d4ba-4003-8363-f8e88d0c65b9)
 
 ### Download viewer
-download [https://github.com/xiao-e-yun/PostArchiverViewer](https://github.com/xiao-e-yun/PostArchiverViewer) and put it in current folder.  
+download [PostArchiverViewer](https://github.com/xiao-e-yun/PostArchiverViewer) and put it in current folder.  
 ![image](https://github.com/user-attachments/assets/cbcbc61d-1fc9-4c5f-bff7-4bd8f8611f7e)
 
 ### Open in browser 
